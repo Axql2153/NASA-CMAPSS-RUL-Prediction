@@ -1,0 +1,15 @@
+# Entornos virtuales y cachés
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datos descargados o generados de C-MAPSS
+data/
+*.zip
+*.txt
+
+# Archivos del sistema / editor
+.DS_Store
+Thumbs.db
